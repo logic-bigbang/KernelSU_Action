@@ -68,7 +68,7 @@ jobs:
           done <<'URLS'
           https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh
           https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/dev/kernel/setup.sh
-          https://raw.githubusercontent.com/SukiSU-Nova/SukiSU-Nova/main/kernel/setup.sh
+          https://github.com/SukiSU-Nova/SukiSU-Nova/blob/main/kernel/setup.sh
           https://raw.githubusercontent.com/ReSukiSU/ReSukiSU/main/kernel/setup.sh
           https://raw.githubusercontent.com/rsuntk/KernelSU/master/kernel/setup.sh
           https://raw.githubusercontent.com/vc-teahouse/Baseband-guard/main/setup.sh
